@@ -24,7 +24,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/o0PXDZvhSZP2Lnxol">
+  <a href="https://share.google/xES313Usv1KARxJNU">
     <img src="https://img.shields.io/badge/⚡%20OPEN%20FAST%20CALCULATOR-B71C1C?style=for-the-badge&logo=google&labelColor=212121&color=E53935" alt="Open Fast Calculator" />
   </a>
 </div>
@@ -266,7 +266,7 @@ Yes — Reload DLC Personas are in the compendium.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/o0PXDZvhSZP2Lnxol">
+  <a href="https://share.google/xES313Usv1KARxJNU">
     <img src="https://img.shields.io/badge/🎴%20LAUNCH%20FUSION%20PLANNER-B71C1C?style=for-the-badge&logo=google&labelColor=212121&color=E53935" alt="Launch Fusion Planner" />
   </a>
 </div>
@@ -287,7 +287,7 @@ Yes — Reload DLC Personas are in the compendium.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/o0PXDZvhSZP2Lnxol">
+  <a href="https://share.google/xES313Usv1KARxJNU">
     <img src="https://img.shields.io/badge/🔮%20START%20FUSING%20NOW-B71C1C?style=for-the-badge&logo=google&labelColor=212121&color=E53935" alt="Start Fusing Now" />
   </a>
 </div>
